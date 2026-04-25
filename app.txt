@@ -99,7 +99,6 @@ elif menu == "🔍 Müşteri Risk Sorgulama":
     
     if st.button("Riski Analiz Et"):
         with st.spinner('Platform veritabanları taranıyor...'):
-            # Simüle edilmiş sonuç
             st.warning("⚠️ **Yüksek İade Riski Tespit Edildi!**")
             col1, col2 = st.columns(2)
             col1.metric("Müşteri Risk Skoru", "84 / 100")
